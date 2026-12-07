@@ -1,0 +1,43 @@
+/* Inter oficial, alojada en el proyecto. Solo cambia la familia tipográfica. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/inter/InterVariable.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/inter/InterVariable-Italic.woff2') format('woff2');
+}
+:root,
+[data-bs-theme] {
+  --bs-font-sans-serif: 'Inter', sans-serif;
+  --bs-font-monospace: 'Inter', sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-font-family-base: var(--bs-font-sans-serif);
+}
+html,
+body {
+  font-family: var(--bs-font-sans-serif);
+}
+input,
+button,
+select,
+textarea {
+  font-family: inherit;
+}
+/* Los editores mantienen sus tamaños y usan la misma fuente que la plantilla. */
+:root .ql-container,
+:root .ql-editor,
+:root .ql-editor code,
+:root .ql-editor pre,
+:root .ql-editor .ql-font-serif,
+:root .ql-editor .ql-font-monospace,
+:root .ql-snow .ql-picker,
+:root .ql-snow .ql-tooltip {
+  font-family: var(--bs-font-sans-serif);
+}

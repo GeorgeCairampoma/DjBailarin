@@ -1,0 +1,281 @@
+/* ==========================================================================
+   Estilos del Módulo Público (Tema Claro) — djbailarin.com
+   Blanco limpio + Carbón Naval (#141d26) + Verde Lima Oficial (#44c912)
+   ========================================================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.navbar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+    gap: 16px;
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--fuente-display);
+    font-weight: 800;
+    font-size: 1.08rem;
+    color: var(--texto-principal);
+}
+
+.marca__logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.navbar__enlaces {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--texto-secundario);
+}
+
+.navbar__enlaces a:hover {
+    color: var(--acento-secundario);
+}
+
+/* --- Hero Claro y Fresco --- */
+.hero {
+    position: relative;
+    padding: 64px 0 56px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 12% 16%, rgba(116, 232, 28, 0.16), transparent 40%),
+        radial-gradient(circle at 86% 24%, rgba(34, 197, 94, 0.14), transparent 44%),
+        linear-gradient(180deg, #ffffff 0%, #f4f8f5 100%);
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.hero__grid {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: var(--radio-pill);
+    background: #e9fbe5;
+    border: 1px solid #9ae688;
+    color: #166534;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 18px;
+}
+
+.hero__titulo {
+    margin: 0 0 16px;
+    font-family: var(--fuente-display);
+    font-size: clamp(2.1rem, 4.4vw, 3.3rem);
+    line-height: 1.12;
+    font-weight: 900;
+    color: #141d26;
+}
+
+.hero__titulo span {
+    background: linear-gradient(135deg, #3ac40e 0%, #168a08 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero__texto {
+    margin: 0 0 28px;
+    font-size: 1.04rem;
+    color: var(--texto-secundario);
+    max-width: 560px;
+}
+
+.hero__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero__stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--borde-sutil);
+}
+
+.hero__stat strong {
+    display: block;
+    font-size: 1.18rem;
+    font-family: var(--fuente-display);
+    color: #1a8a0a;
+}
+
+.hero__stat span {
+    font-size: 0.82rem;
+    color: var(--texto-tenue);
+}
+
+.hero__visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero__marco {
+    position: relative;
+    border-radius: var(--radio-lg);
+    padding: 26px;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(116, 232, 28, 0.14) 0%, #ffffff 70%);
+    border: 1px solid #d5ebd8;
+    box-shadow: 0 20px 50px rgba(20, 29, 38, 0.10);
+    max-width: 420px;
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+.hero__imagen {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 22px rgba(20, 29, 38, 0.14));
+}
+
+/* --- Secciones --- */
+.seccion {
+    padding: 64px 0;
+}
+
+.seccion--alterna {
+    background: #ffffff;
+    border-bottom: 1px solid var(--borde-sutil);
+}
+
+.seccion__encabezado {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 38px;
+}
+
+.seccion__encabezado h2 {
+    margin: 0 0 10px;
+    font-family: var(--fuente-display);
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: var(--texto-principal);
+}
+
+.seccion__encabezado p {
+    margin: 0;
+    color: var(--texto-secundario);
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.servicio-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color var(--transicion), transform var(--transicion), box-shadow var(--transicion);
+}
+
+.servicio-card:hover {
+    border-color: #86efac;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(20, 29, 38, 0.08);
+}
+
+.servicio-card__icono {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #ecfdf1;
+    border: 1px solid #bbf7d0;
+    font-size: 1.3rem;
+}
+
+.servicio-card h3 {
+    margin: 4px 0 0;
+    font-size: 1.08rem;
+    color: var(--texto-principal);
+}
+
+.servicio-card p {
+    margin: 0;
+    color: var(--texto-secundario);
+    font-size: 0.92rem;
+}
+
+.cal-nota-margen {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: var(--radio-sm);
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    font-size: 0.85rem;
+    color: #166534;
+}
+
+/* --- Footer --- */
+.footer {
+    padding: 34px 0;
+    background: #ffffff;
+    border-top: 1px solid var(--borde-sutil);
+    color: var(--texto-tenue);
+    font-size: 0.86rem;
+}
+
+.footer__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer a:hover {
+    color: var(--acento-secundario);
+}
+
+@media (max-width: 900px) {
+    .hero__grid {
+        grid-template-columns: 1fr;
+    }
+    .hero__visual {
+        order: -1;
+    }
+    .hero__marco {
+        max-width: 300px;
+        padding: 18px;
+    }
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+    .navbar__enlaces {
+        display: none;
+    }
+}

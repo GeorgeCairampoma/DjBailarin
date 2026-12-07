@@ -1,0 +1,411 @@
+/* ==========================================================================
+   Tema Vuexy Personalizado — DJ George "El DJ Bailarín" (djbailarin.com)
+   Paleta variada de Verde Limón extraída del logo oficial sobre Vuexy Light:
+     - Limón Brillante:  #86f224 / #74e81c (ecualizador y tope de letras)
+     - Limón Vibrante:   #49c914 / #34b50e (anillo orbital y cuerpo)
+     - Verde Hoja/Club:  #1e960a / #157307 (profundidad y texto legible)
+     - Limón Pastel:     #f3fde9 / #e5fad3 (fondos suaves y badges)
+     - Carbón Naval:     #141d26 (trazo del logo y títulos)
+   ========================================================================== */
+
+:root,
+[data-bs-theme=light] {
+    --dj-lime-bright: #86f224;
+    --dj-lime: #74e81c;
+    --dj-lime-mid: #49c914;
+    --dj-green: #2eaa0c;
+    --dj-green-deep: #1b8509;
+    --dj-green-dark: #146607;
+    --dj-lime-soft: #f2fde8;
+    --dj-lime-tint: #e4f9d2;
+    --dj-lime-border: #b9ec95;
+    --dj-navy: #141d26;
+
+    --bs-primary: #34b50e;
+    --bs-primary-rgb: 52, 181, 14;
+    --bs-primary-text-emphasis: #146607;
+    --bs-primary-bg-subtle: #e7fae0;
+    --bs-primary-border-subtle: #b9ec95;
+    --bs-link-color: #1e960a;
+    --bs-link-hover-color: #146607;
+    --bs-heading-color: #141d26;
+    --bs-body-bg: #f6faf4;
+    --bs-body-color: #3f4d45;
+}
+
+/* ==========================================================================
+   Header / Navbar Administrativo (elimina rojo residual de aula-virtual)
+   ========================================================================== */
+#layout-navbar,
+.layout-navbar.navbar-detached.dj-admin-navbar {
+    background: linear-gradient(90deg, #ffffff 0%, #f5feee 68%, #e9fad9 100%) !important;
+    border: 1px solid #d2f1ba !important;
+    border-left: 4px solid var(--dj-lime-mid) !important;
+    color: var(--dj-navy) !important;
+    box-shadow: 0 4px 18px rgba(46, 170, 12, 0.08) !important;
+}
+
+#layout-navbar .text-heading,
+#layout-navbar .nav-link {
+    color: var(--dj-navy) !important;
+}
+
+#layout-navbar .text-body-secondary {
+    color: #556b5a !important;
+}
+
+.dj-navbar-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--dj-lime-bright), var(--dj-green));
+    box-shadow: 0 0 0 4px rgba(116, 232, 28, 0.22);
+}
+
+.dj-avatar-lime {
+    background: linear-gradient(135deg, var(--dj-lime-bright) 0%, var(--dj-lime-mid) 55%, var(--dj-green-deep) 100%) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    box-shadow: 0 3px 10px rgba(52, 181, 14, 0.28);
+}
+
+/* ==========================================================================
+   Botones, Badges y Acentos Variados en Gama Verde Limón
+   ========================================================================== */
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #34b50e;
+    --bs-btn-border-color: #2ea60c;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #269908;
+    --bs-btn-hover-border-color: #1f8506;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #1c7d05;
+    --bs-btn-active-border-color: #1c7d05;
+    background-image: linear-gradient(135deg, #64de17 0%, #34b50e 60%, #1f970a 100%);
+    box-shadow: 0 3px 10px rgba(52, 181, 14, 0.30);
+}
+
+.btn-primary:hover {
+    background-image: linear-gradient(135deg, #58cf12 0%, #2aa00a 60%, #198207 100%);
+    box-shadow: 0 5px 16px rgba(52, 181, 14, 0.42);
+}
+
+.btn-outline-primary {
+    color: var(--dj-green-deep);
+    border-color: var(--dj-lime-mid);
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(135deg, var(--dj-lime-mid), var(--dj-green-deep));
+    border-color: var(--dj-green-deep);
+    color: #ffffff;
+}
+
+.btn-label-primary {
+    color: var(--dj-green-deep) !important;
+    background-color: var(--dj-lime-tint) !important;
+    border: 1px solid #c6f0a5 !important;
+}
+
+.btn-label-primary:hover {
+    background-color: #d4f6b8 !important;
+    color: var(--dj-green-dark) !important;
+}
+
+.bg-label-primary {
+    background-color: var(--dj-lime-tint) !important;
+    color: var(--dj-green-deep) !important;
+}
+
+.badge-finalizado {
+    background-color: #e0e7ff !important;
+    color: #3730a3 !important;
+}
+
+.text-primary {
+    color: var(--dj-green-deep) !important;
+}
+
+.btn-whatsapp {
+    background: linear-gradient(135deg, #2ee068 0%, #1fb954 100%);
+    border-color: #1eb050;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(31, 185, 84, 0.28);
+}
+
+.btn-whatsapp:hover {
+    background: linear-gradient(135deg, #22c55e 0%, #169c46 100%);
+    border-color: #169c46;
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   Sidebar Vuexy con degradado y detalles en tonos Verde Limón
+   ========================================================================== */
+#layout-menu.bg-menu-theme {
+    background: linear-gradient(180deg, #ffffff 0%, #fafef7 100%) !important;
+    border-right: 1px solid #e2efe0 !important;
+}
+
+.bg-menu-theme .menu-header {
+    color: #627d65 !important;
+}
+
+.bg-menu-theme .menu-inner > .menu-item:not(.active) > .menu-link:hover {
+    background-color: var(--dj-lime-soft) !important;
+    color: var(--dj-green-deep) !important;
+}
+
+.bg-menu-theme .menu-inner > .menu-item.active > .menu-link {
+    background: linear-gradient(115deg, #1f9b0b 0%, #44c712 58%, #82ef22 100%) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(68, 199, 18, 0.34) !important;
+}
+
+.bg-menu-theme .menu-inner > .menu-item.active > .menu-link .menu-icon,
+.bg-menu-theme .menu-inner > .menu-item.active > .menu-link i {
+    color: #ffffff !important;
+}
+
+/* Tarjetas y bordes sutiles con toque fresco */
+.card {
+    border: 1px solid #e4efe2;
+    box-shadow: 0 4px 16px rgba(20, 29, 38, 0.045);
+}
+
+/* Focus inputs Vuexy en verde marca */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--dj-lime-mid) !important;
+    box-shadow: 0 0 0 0.2rem rgba(73, 201, 20, 0.18) !important;
+}
+
+.form-check-input:checked {
+    background-color: var(--dj-green) !important;
+    border-color: var(--dj-green) !important;
+}
+
+/* ==========================================================================
+   Portada Pública (Landing Vuexy Light en gama Verde Limón)
+   ========================================================================== */
+.dj-navbar {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(244, 253, 236, 0.96) 100%) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #d5f0bf;
+}
+
+.dj-hero {
+    background:
+        radial-gradient(circle at 12% 16%, rgba(134, 242, 36, 0.24), transparent 38%),
+        radial-gradient(circle at 86% 24%, rgba(46, 170, 12, 0.16), transparent 44%),
+        linear-gradient(180deg, #ffffff 0%, #f1fce8 100%);
+    border-bottom: 1px solid #d9f1c7;
+}
+
+.dj-hero-grad {
+    background: linear-gradient(135deg, #56d615 0%, #249e0b 55%, #157007 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.dj-hero-texto {
+    color: #111827 !important;
+    font-weight: 400;
+}
+
+.dj-hero small.text-body-secondary {
+    color: #1f2937 !important;
+}
+
+.dj-logo-stage {
+    background: radial-gradient(circle at 50% 46%, rgba(134, 242, 36, 0.20) 0%, #ffffff 72%);
+    border: 1px solid #c6eea8;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    box-shadow: 0 18px 48px rgba(30, 150, 10, 0.11);
+}
+
+.dj-logo-stage img {
+    max-width: 340px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    filter: drop-shadow(0 10px 22px rgba(20, 29, 38, 0.12));
+}
+
+/* Login Cover Panel */
+.dj-auth-cover {
+    background:
+        radial-gradient(circle at 22% 24%, rgba(134, 242, 36, 0.28), transparent 44%),
+        radial-gradient(circle at 80% 78%, rgba(46, 170, 12, 0.20), transparent 45%),
+        linear-gradient(145deg, #f7fef2 0%, #e4f9d3 100%);
+}
+
+/* ==========================================================================
+   Calendario Interactivo 2027 (Reciclado en Público y Backoffice Vuexy)
+   ========================================================================== */
+.cal-semana {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #556b5a;
+    text-transform: uppercase;
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+.cal-celda-vacia {
+    min-height: 76px;
+    border-radius: 0.5rem;
+    background: #f6faf4;
+}
+
+.cal-dia {
+    min-height: 78px;
+    padding: 0.5rem 0.6rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e2ece0;
+    background: #ffffff;
+    color: #141d26;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    font-family: inherit;
+}
+
+.cal-dia:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(30, 150, 10, 0.12);
+}
+
+.cal-dia__num {
+    font-size: 0.96rem;
+    font-weight: 700;
+}
+
+.cal-dia__etiqueta {
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.cal-dia--disponible {
+    background: linear-gradient(180deg, #f4fde9 0%, #eafad7 100%);
+    border-color: #a9e87c;
+}
+
+.cal-dia--disponible:hover {
+    border-color: var(--dj-lime-mid);
+}
+
+.cal-dia--disponible .cal-dia__etiqueta {
+    color: var(--dj-green-deep);
+}
+
+.cal-dia--parcial {
+    background: #fffbeb;
+    border-color: #fcd34d;
+}
+
+.cal-dia--parcial .cal-dia__etiqueta {
+    color: #b45309;
+}
+
+.cal-dia--reservado {
+    background: #fef2f2;
+    border-color: #fca5a5;
+}
+
+.cal-dia--reservado .cal-dia__etiqueta {
+    color: #b91c1c;
+}
+
+.cal-dia--bloqueado {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #64748b;
+}
+
+.cal-dia--bloqueado .cal-dia__etiqueta {
+    color: #475569;
+}
+
+.cal-dia--finalizado {
+    background: #eef2ff;
+    border-color: #a5b4fc;
+}
+
+.cal-dia--finalizado .cal-dia__etiqueta {
+    color: #3730a3;
+}
+
+.cal-dia--pasado {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    color: #94a3b8;
+    opacity: 0.78;
+}
+
+.cal-dia--pasado .cal-dia__etiqueta {
+    color: #94a3b8;
+}
+
+.leyenda-punto {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.leyenda-punto--disponible { background: #52cf15; }
+.leyenda-punto--parcial    { background: #f59e0b; }
+.leyenda-punto--reservado  { background: #ef4444; }
+.leyenda-punto--finalizado { background: #6366f1; }
+.leyenda-punto--bloqueado  { background: #94a3b8; }
+
+.estado-horario-box {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.88rem;
+    border: 1px solid #d5e8cf;
+    background: #f6fcf2;
+    color: #445849;
+}
+
+.estado-horario-box--ok {
+    background: #edfbe2;
+    border-color: #9ae46e;
+    color: #166534;
+}
+
+.estado-horario-box--error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+}
+
+@media (max-width: 768px) {
+    .cal-dia {
+        min-height: 62px;
+        padding: 0.35rem 0.4rem;
+    }
+    .cal-dia__etiqueta {
+        font-size: 0.6rem;
+    }
+}

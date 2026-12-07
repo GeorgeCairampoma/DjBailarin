@@ -1,0 +1,38 @@
+# ============================================================================
+# DJ Bailarín (djbailarin.com) - Front Controller & Seguridad LiteSpeed/Apache
+# Listo para public_html en Hostinger (Plan Premium)
+# ============================================================================
+
+Options -Indexes -MultiViews
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Forzar HTTPS en producción (descomentar al activar SSL en Hostinger)
+    # RewriteCond %{HTTPS} !=on
+    # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Bloquear acceso directo a archivos sensibles y carpetas internas del MVC
+    RewriteRule ^(\.env|\.git|\.htaccess|composer\.(json|lock)|server\.php|config|nucleo|modelo|controlador|vista|servicios|database|storage)(/|$) - [F,L,NC]
+
+    # Permitir archivos estáticos reales en assets/ y scripts/
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Enviar todas las demás peticiones al Front Controller
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Evitar ejecución directa de scripts PHP en carpetas públicas de recursos
+<FilesMatch "\.(env|sql|log|ini|sh|bak)$">
+    Require all denied
+</FilesMatch>

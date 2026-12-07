@@ -1,0 +1,93 @@
+/* ==========================================================================
+   Sistema de Diseño Compartido (Tokens) — DJ George "El DJ Bailarín"
+   Tema Claro Moderno con la paleta oficial del logo:
+   Blanco Puro (#ffffff), Gris Suave (#f4f7f5), Carbón Naval (#141d26)
+   y Verde Lima / Club (#5cd110 -> #1ea80c).
+   Reciclado en módulo público y panel administrativo.
+   ========================================================================== */
+
+:root {
+    /* Fondos claros limpios */
+    --bg-base: #f4f7f5;
+    --bg-superficie: #ffffff;
+    --bg-elevado: #eef4ef;
+    --bg-hover: #e3eee5;
+
+    /* Bordes */
+    --borde-sutil: #dce6de;
+    --borde-activo: #49c413;
+
+    /* Texto (alto contraste sobre fondo claro, basado en el trazo oscuro del logo) */
+    --texto-principal: #141d26;
+    --texto-secundario: #475569;
+    --texto-tenue: #64748b;
+    --texto-exito: #15803d;
+    --texto-peligro: #dc2626;
+
+    /* Acentos oficiales de marca (Verde Lima -> Verde Club del logo) */
+    --acento-primario: #3eb810;
+    --acento-primario-hover: #2fa00a;
+    --acento-secundario: #1a940a;
+    --acento-lima: #6ee419;
+    --acento-gradiente: linear-gradient(135deg, #74e81c 0%, #44c912 58%, #1da60b 100%);
+
+    /* Alias de compatibilidad para vistas */
+    --acento-oro: #239e0e;
+    --acento-oro-hover: #1a8309;
+    --acento-violeta: #141d26;
+
+    /* Estados de calendario y contratos (optimizados para fondo claro) */
+    --estado-disponible: #22c55e;
+    --estado-disponible-bg: #ecfdf1;
+    --estado-parcial: #f59e0b;
+    --estado-parcial-bg: #fffbeb;
+    --estado-reservado: #ef4444;
+    --estado-reservado-bg: #fef2f2;
+    --estado-bloqueado: #94a3b8;
+    --estado-bloqueado-bg: #f1f5f9;
+    --estado-whatsapp: #22c55e;
+    --estado-whatsapp-hover: #16a34a;
+
+    /* Tipografía y radios */
+    --fuente-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --fuente-display: 'Montserrat', 'Inter', -apple-system, sans-serif;
+    --radio-sm: 8px;
+    --radio-md: 14px;
+    --radio-lg: 20px;
+    --radio-pill: 999px;
+
+    /* Sombras suaves para tema claro */
+    --sombra-card: 0 8px 26px rgba(20, 29, 38, 0.06);
+    --sombra-glow: 0 8px 22px rgba(68, 201, 18, 0.28);
+
+    /* Espaciado y layout */
+    --contenedor-max: 1180px;
+    --transicion: 0.2s ease;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-base);
+    background-color: var(--bg-base);
+    color: var(--texto-principal);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}

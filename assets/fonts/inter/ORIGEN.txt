@@ -1,0 +1,5 @@
+Inter 4.1, distribución oficial sin modificaciones en los archivos de fuente.
+Fuente: https://rsms.me/inter/download/
+Archivo: https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
+Licencia: LICENSE.txt (SIL Open Font License 1.1).
+Inter-Regular-metricas.json se deriva de las métricas del TTF incluido; se utiliza para incrustarlo en PDF.

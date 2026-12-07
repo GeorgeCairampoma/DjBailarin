@@ -1,0 +1,524 @@
+/* ==========================================================================
+   Componentes Visuales Reutilizables (Tema Claro) — DJ George
+   Botones, tarjetas, formularios, tablas, badges, alertas, modales y calendario.
+   ========================================================================== */
+
+.contenedor {
+    width: 100%;
+    max-width: var(--contenedor-max);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Botones --- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: var(--radio-sm);
+    border: 1px solid transparent;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform var(--transicion), background var(--transicion), border-color var(--transicion), box-shadow var(--transicion);
+    white-space: nowrap;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn--sm {
+    padding: 7px 13px;
+    font-size: 0.82rem;
+}
+
+.btn--primario {
+    background: var(--acento-gradiente);
+    color: #0b1908;
+    font-weight: 700;
+    box-shadow: var(--sombra-glow);
+}
+
+.btn--primario:hover {
+    filter: brightness(1.04);
+}
+
+.btn--secundario {
+    background: #ffffff;
+    color: var(--texto-principal);
+    border-color: var(--borde-sutil);
+}
+
+.btn--secundario:hover {
+    background: var(--bg-elevado);
+    border-color: #b7d6bc;
+}
+
+.btn--peligro {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+.btn--peligro:hover {
+    background: #fee2e2;
+}
+
+.btn--whatsapp {
+    background: var(--estado-whatsapp);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(34, 197, 94, 0.25);
+}
+
+.btn--whatsapp:hover {
+    background: var(--estado-whatsapp-hover);
+}
+
+.btn--bloque {
+    width: 100%;
+}
+
+/* --- Tarjetas --- */
+.tarjeta {
+    background: var(--bg-superficie);
+    border: 1px solid var(--borde-sutil);
+    border-radius: var(--radio-md);
+    padding: 22px;
+    box-shadow: var(--sombra-card);
+}
+
+.tarjeta__cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.tarjeta__titulo {
+    margin: 0;
+    font-family: var(--fuente-display);
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--texto-principal);
+}
+
+/* --- Badges --- */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: var(--radio-pill);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.badge--pagado, .badge--disponible {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+}
+
+.badge--confirmado {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #7dd3fc;
+}
+
+.badge--pendiente, .badge--parcial {
+    background: #fef3c7;
+    color: #b45309;
+    border: 1px solid #fcd34d;
+}
+
+.badge--cancelado, .badge--reservado {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.badge--bloqueado, .badge--neutro {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+/* --- Alertas --- */
+.alerta {
+    padding: 13px 16px;
+    border-radius: var(--radio-sm);
+    margin-bottom: 18px;
+    font-size: 0.92rem;
+    border: 1px solid transparent;
+}
+
+.alerta--exito {
+    background: #ecfdf1;
+    border-color: #86efac;
+    color: #166534;
+}
+
+.alerta--error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+}
+
+.alerta--info {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #14532d;
+}
+
+/* --- Formularios --- */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo--full {
+    grid-column: 1 / -1;
+}
+
+.campo label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--texto-principal);
+}
+
+.input, .select, .textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border-radius: var(--radio-sm);
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 0.94rem;
+    transition: border-color var(--transicion), box-shadow var(--transicion);
+}
+
+.input:focus, .select:focus, .textarea:focus {
+    outline: none;
+    border-color: var(--acento-primario);
+    box-shadow: 0 0 0 3px rgba(73, 196, 19, 0.18);
+}
+
+.input[readonly] {
+    background: #f8faf9;
+    font-weight: 700;
+}
+
+.textarea {
+    min-height: 92px;
+    resize: vertical;
+}
+
+.ayuda {
+    font-size: 0.78rem;
+    color: var(--texto-tenue);
+}
+
+/* --- Tablas --- */
+.tabla-envoltura {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.tabla th {
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--texto-tenue);
+    background: #f8fbf9;
+    border-bottom: 1px solid var(--borde-sutil);
+    white-space: nowrap;
+}
+
+.tabla td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #edf2ee;
+    vertical-align: middle;
+}
+
+.tabla tbody tr:hover {
+    background: #f6fbf7;
+}
+
+/* --- Calendario Reutilizable (Público y Admin) --- */
+.cal-barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.cal-mes-titulo {
+    margin: 0;
+    font-family: var(--fuente-display);
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-transform: capitalize;
+    color: var(--texto-principal);
+}
+
+.cal-controles {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.leyenda-calendario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 16px;
+    font-size: 0.84rem;
+    color: var(--texto-secundario);
+}
+
+.leyenda-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.leyenda-punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.leyenda-punto--disponible { background: #22c55e; }
+.leyenda-punto--parcial    { background: #f59e0b; }
+.leyenda-punto--reservado  { background: #ef4444; }
+.leyenda-punto--bloqueado  { background: #94a3b8; }
+
+.cal-semana {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--texto-tenue);
+    text-transform: uppercase;
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.cal-celda-vacia {
+    min-height: 74px;
+    border-radius: var(--radio-sm);
+    background: #f8faf9;
+}
+
+.cal-dia {
+    min-height: 76px;
+    padding: 8px;
+    border-radius: var(--radio-sm);
+    border: 1px solid var(--borde-sutil);
+    background: #ffffff;
+    color: var(--texto-principal);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    cursor: pointer;
+    transition: transform var(--transicion), border-color var(--transicion), box-shadow var(--transicion);
+    font-family: inherit;
+}
+
+.cal-dia:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(20, 29, 38, 0.08);
+}
+
+.cal-dia__num {
+    font-size: 0.98rem;
+    font-weight: 700;
+}
+
+.cal-dia__etiqueta {
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.cal-dia--disponible {
+    background: var(--estado-disponible-bg);
+    border-color: #86efac;
+}
+
+.cal-dia--disponible .cal-dia__etiqueta {
+    color: #15803d;
+}
+
+.cal-dia--parcial {
+    background: var(--estado-parcial-bg);
+    border-color: #fcd34d;
+}
+
+.cal-dia--parcial .cal-dia__etiqueta {
+    color: #b45309;
+}
+
+.cal-dia--reservado {
+    background: var(--estado-reservado-bg);
+    border-color: #fca5a5;
+}
+
+.cal-dia--reservado .cal-dia__etiqueta {
+    color: #b91c1c;
+}
+
+.cal-dia--bloqueado {
+    background: var(--estado-bloqueado-bg);
+    border-color: #cbd5e1;
+    color: #64748b;
+}
+
+.cal-dia--bloqueado .cal-dia__etiqueta {
+    color: #475569;
+}
+
+/* --- Modales --- */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.52);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    z-index: 1000;
+}
+
+.modal-overlay.activo {
+    display: flex;
+}
+
+.modal {
+    width: 100%;
+    max-width: 500px;
+    background: #ffffff;
+    border: 1px solid var(--borde-sutil);
+    border-radius: var(--radio-lg);
+    padding: 24px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.22);
+    animation: modalEntrada 0.18s ease-out;
+}
+
+@keyframes modalEntrada {
+    from { opacity: 0; transform: translateY(10px) scale(0.98); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal__cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.modal__titulo {
+    margin: 0;
+    font-family: var(--fuente-display);
+    font-size: 1.15rem;
+    color: var(--texto-principal);
+}
+
+.modal__cerrar {
+    background: #f8fafc;
+    border: 1px solid var(--borde-sutil);
+    color: var(--texto-secundario);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
+.modal__cerrar:hover {
+    color: var(--texto-principal);
+    background: var(--bg-elevado);
+}
+
+.bloques-lista {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bloques-lista li {
+    padding: 10px 12px;
+    border-radius: var(--radio-sm);
+    background: #f8fbf9;
+    border: 1px solid var(--borde-sutil);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+}
+
+@media (max-width: 720px) {
+    .form-grid, .form-grid--3 {
+        grid-template-columns: 1fr;
+    }
+    .cal-dia {
+        min-height: 60px;
+        padding: 6px;
+    }
+    .cal-dia__etiqueta {
+        font-size: 0.6rem;
+    }
+}
